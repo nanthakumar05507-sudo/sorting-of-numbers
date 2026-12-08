@@ -1,4 +1,4 @@
-# sorting-of-numbers
+# Sorting-of-numbers
 ## Aim
 To write and execute an Assembly Language Program for sorting data in Ascending and  descending order using 8051 microcontroller on Keil software.
 ---
@@ -22,14 +22,15 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
 
 ## Program (Ascending order)
 
-```asm
+<img width="537" height="661" alt="Screenshot 2026-12-04 104652" src="https://github.com/user-attachments/assets/0e6d96e6-6835-4044-8bd2-7f99016f913c" />
 
 
 
 
-```
 ## OUTPUT(Ascending order)
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-08 at 21 12 05" src="https://github.com/user-attachments/assets/f56134a1-2558-43dd-b6ef-e317bdff3d47" />
 
+<img width="1092" height="507" alt="Screenshot 2026-12-04 104716" src="https://github.com/user-attachments/assets/6fc3da26-739e-4f3d-be75-999b70a0e0ba" />
 
 
 ---
@@ -48,17 +49,18 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
 ---
 ## Program (Descending order)
 
-```asm
+
+
+<img width="672" height="696" alt="Screenshot 2026-12-04 104740" src="https://github.com/user-attachments/assets/50f35717-f127-4452-9615-3c40e69211be" />
 
 
 
 
-```
+
 ## OUTPUT(Descending order)
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-08 at 21 14 57" src="https://github.com/user-attachments/assets/2ffd226f-a597-47a6-b493-744be9025100" />
+<img width="1063" height="345" alt="Screenshot 2026-12-04 104803" src="https://github.com/user-attachments/assets/907bf336-d315-4531-aaf9-b6df322ece8b" />
 
-
-
----
 ## RESULT:
 Thus the sorting of given data was done using 8051 keil software.
 
